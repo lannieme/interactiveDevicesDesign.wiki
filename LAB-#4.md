@@ -106,19 +106,43 @@ It will print the largest sensor value and which one of the FSR won on the LCD s
 
 <img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/FSRfight.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/FSRfight.png" width="500" />
 
-# Part D. Timer
+# Part D. Timer - Nyan Cat Timer
 
 ### **Video:** 
-### [Timer Video](https://drive.google.com/open?id=1HQSsyt-_hyOZXNrUzPHLDSZnuR51n0m2)
+### [Timer Video](https://drive.google.com/open?id=1GywJSD0D7zCGv0pVhK5vlTchnu3mwJzm)
 
-<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer.jpg" width="500" />
+
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/Tone.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/Tone.jpg" width="500" />
 
 
 
 **Explanation:**
 
-When press the FSR, it will automatically start a countdown of 10 seconds. During the countdown, the remaining time will show up on the LCD screen. Once the time is up, it will show on the LCD screen that “Time’s up!” and then the LED light will light orange.
+After press the FSR, it will automatically start a countdown of 10 seconds. During the countdown, the remaining time will show up on the LCD screen. Once the time is up, it will show on the LCD screen that “Time’s up!” and then the LED light will light orange. And then the speaker will start to sing Nyan cat.
+
+**Reference**
+
+For creating the Nyan cat sound through speaker, I utilize this Creative Common licensed code from Github - [Nyan_Cat.ino](https://github.com/electricmango/Arduino-Music-Project/blob/master/Nyan_Cat/Nyan_Cat.ino)
 
 **Code:**
 
-<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer.png" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer+tone.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer+tone.png" width="900" />
+
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer+tone2.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer+tone2.png" width="900" />
+
+# Part E. Tone
+
+**a. How would you change the code to make the song play twice as fast?**
+
+Need to change the noteDuration to double of its original duration. Like following:
+
+```
+// note durations: 4 = quarter note, 8 = eighth note, etc.:
+int noteDurations[] = {
+  8, 16, 16, 8, 8, 8, 8, 8
+};
+```
+
+**b. What song is playing?**
+
+It's the opening theme song from Star Wars.
