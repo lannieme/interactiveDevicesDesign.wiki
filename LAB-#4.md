@@ -28,6 +28,7 @@ Resistance.
 **b. Modify the code or the circuit so that the LED lights only while the button is depressed. Include your code in your lab write-up.**
 
 Used the design, so no need to change the high/low state to make sure lights only show up when button is pressed.
+
 <img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/button.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/button.jpg" width="500" />
 
 ```void loop() {
