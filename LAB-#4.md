@@ -9,7 +9,7 @@ digitalWrite(9, HIGH);
 digitalWrite(9, LOW);
 ```
 
-<img src="https://lh6.googleusercontent.com/Glzk0k0qHzSxQGw7uXiJEcbO5DpzQWhxk6wTeENyDqETQTZ_BfoTj-RMTOnVgKZf6h8ONXaFi53PBlKMOnrF=w1588-h925" data-canonical-src="https://lh6.googleusercontent.com/Glzk0k0qHzSxQGw7uXiJEcbO5DpzQWhxk6wTeENyDqETQTZ_BfoTj-RMTOnVgKZf6h8ONXaFi53PBlKMOnrF=w1588-h925" width="500" />
+<img src="Lab4/FSR.jpg" data-canonical-src="Lab4/FSR.jpg" width="500" />
 
 **b. What line(s) of code do you need to change to change the rate of blinking?**
 
@@ -119,4 +119,3 @@ When press the FSR, it will automatically start a countdown of 10 seconds. Durin
 **Code:**
 
 <img src="https://lh3.googleusercontent.com/G5IfweLxIbVBoc0OSGNZxHWEpU85GdkykE9hLCHetSzMZe-AhDJmVH02PvWLoKsDuK474OTM_s0UMd_Vke8L=w1588-h925" data-canonical-src="https://lh3.googleusercontent.com/G5IfweLxIbVBoc0OSGNZxHWEpU85GdkykE9hLCHetSzMZe-AhDJmVH02PvWLoKsDuK474OTM_s0UMd_Vke8L=w1588-h925" width="500" />
-
