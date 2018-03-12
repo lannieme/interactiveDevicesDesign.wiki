@@ -75,12 +75,12 @@ anything range from 0 to 1023
 
 **b. What kind of relationship does the resistance have as a function of the force applied? (e.g., linear?)**
 
-It’s likely linearly - the higher the force, the lower the frequency the LED light blinks, also higher the resistance.
+It’s seems linear but based on [reference here](https://learn.adafruit.com/force-sensitive-resistor-fsr/overview), it's actually a log relationship - the higher the force, the lower the frequency the LED light blinks, also higher the resistance.
 
 **c. Can you change the LED fading code values so that you get the full range of output voltages from using**
 **your FSR?**
 
-Yes, it’s doable. The FSR value ranges from 0 to 1023, while the value for LED ranges from 0 to 255. We could be change the value to LED with sensorValue/4(approximately) in analogWrite(ledPin, sensorValue/4) function.
+Yes, it’s doable. The FSR value ranges from 0 to 1023, while the value for LED ranges from 0 to 255（based on Arduino reference [here](https://www.arduino.cc/en/Tutorial/PWM). We could be change the value to LED with sensorValue/4(approximately) in `analogWrite(ledPin, sensorValue/4)` function.
 
 # Part C. LCD
 **a. What voltage level do you need to power your display? b. What voltage level do you need to power the display backlight?**
