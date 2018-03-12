@@ -9,7 +9,7 @@ digitalWrite(9, HIGH);
 digitalWrite(9, LOW);
 ```
 
-<img src="Lab4/FSR.jpg" data-canonical-src="Lab4/FSR.jpg" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/blink.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/blink.png" width="500" />
 
 **b. What line(s) of code do you need to change to change the rate of blinking?**
 
@@ -28,7 +28,7 @@ Resistance.
 **b. Modify the code or the circuit so that the LED lights only while the button is depressed. Include your code in your lab write-up.**
 
 Used the design, so no need to change the high/low state to make sure lights only show up when button is pressed.
-<img src="https://lh3.googleusercontent.com/eMNDXYQuXxcm4mhywyb5fnQ7vsU4iiC6WvUZ3IU0vBB7NyMPkO1SPNQZwSBTgmFbuFE5p0qcJzd6Svghz8vB=w1588-h925" data-canonical-src="https://lh3.googleusercontent.com/eMNDXYQuXxcm4mhywyb5fnQ7vsU4iiC6WvUZ3IU0vBB7NyMPkO1SPNQZwSBTgmFbuFE5p0qcJzd6Svghz8vB=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/button.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/button.jpg" width="500" />
 
 ```void loop() {
 // read the state of the pushbutton value: buttonState = digitalRead(buttonPin);
@@ -60,14 +60,14 @@ We can change the increment on fadeValue to a non-linear function, e.g. log func
 # Part B. Advanced Inputs
 ## 1. Potentiometer
 
-<img src="https://lh3.googleusercontent.com/mfJxX7V31L7urmQK3tstIinRguDwHU5I8YVGjBnfuiYJCnkzhgJ-U2QyV4icadJZNBiBDV1ZydXcdbtC7q3S=w1588-h925" data-canonical-src="https://lh3.googleusercontent.com/mfJxX7V31L7urmQK3tstIinRguDwHU5I8YVGjBnfuiYJCnkzhgJ-U2QyV4icadJZNBiBDV1ZydXcdbtC7q3S=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/potentiometer.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/potentiometer.jpg" width="500" />
 
-<img src="https://lh6.googleusercontent.com/33bZnXWy_kzGtB_2YTgHhFCGGu40pVd6QAJO3bW90GGSa7X1Chj1u8iYLb2j2hq7evNtRkwd2-p0mR8Nuu8H=w1588-h925" data-canonical-src="https://lh6.googleusercontent.com/33bZnXWy_kzGtB_2YTgHhFCGGu40pVd6QAJO3bW90GGSa7X1Chj1u8iYLb2j2hq7evNtRkwd2-p0mR8Nuu8H=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/sensorlog.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/sensorlog.png" width="500" />
 
-<img src="https://lh4.googleusercontent.com/u8qVDw6q2hJvjHKjtLNtJb44fyndMN4E_mm8W1rnsPa-Xp5oaNk_PQ9uqLfJvn3nwU7tlSLDbVuPeSQ535R8=w1588-h925" data-canonical-src="https://lh4.googleusercontent.com/u8qVDw6q2hJvjHKjtLNtJb44fyndMN4E_mm8W1rnsPa-Xp5oaNk_PQ9uqLfJvn3nwU7tlSLDbVuPeSQ535R8=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/potentiometer.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/potentiometer.png" width="500" />
 
 ## 2. Force Sensitive Sensor
-<img src="https://lh5.googleusercontent.com/L0qIvoquv3PHfPi8xN7kGp1I_YtrMcBKgtXIkIv-pqoCMQxpaUtp4P-rGH7zdJGijtLJWETdGS-_H-E4ceGS=w1588-h925" data-canonical-src="https://lh5.googleusercontent.com/L0qIvoquv3PHfPi8xN7kGp1I_YtrMcBKgtXIkIv-pqoCMQxpaUtp4P-rGH7zdJGijtLJWETdGS-_H-E4ceGS=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/FSR.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/FSR.jpg" width="500" />
 
 **a. What resistance values do you see from your force sensor?**
 
@@ -93,24 +93,27 @@ I reversed the order of the pin on LCD due to the graph [here](https://github.co
 
 **c. What line of code do you need to change to make it flash your name instead of "Hello World”?**
 
-<img src="https://lh4.googleusercontent.com/FWP7ghb-E__II9_2ZZaYmHzYn6FEMmecxrmPXVkglZvzZtIS0qVRKcb4KEyDx0T3QVbZrHMsTLfX9McEugPG=w1588-h925" data-canonical-src="https://lh4.googleusercontent.com/FWP7ghb-E__II9_2ZZaYmHzYn6FEMmecxrmPXVkglZvzZtIS0qVRKcb4KEyDx0T3QVbZrHMsTLfX9McEugPG=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/LCDname.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/LCDname.png" width="500" />
 
 **d. Include a copy of your Lowly Multimeter code in your lab write-up.**
 
-<img src="https://lh4.googleusercontent.com/EoMLcvcX_TktdA3VMLc0_rWewVpijn097CCmNWZ-y1UvTv9vj_x5_gaYUToxZCdpkC5l_9d6nzDxkkKlDb46=w1588-h925" data-canonical-src="https://lh4.googleusercontent.com/EoMLcvcX_TktdA3VMLc0_rWewVpijn097CCmNWZ-y1UvTv9vj_x5_gaYUToxZCdpkC5l_9d6nzDxkkKlDb46=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/lowlyMultimeter.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/lowlyMultimeter.png" width="500" />
 
 
 **e. Include a copy of your FSR thumb wrestling code in your lab write-up.**
 
 It will print the largest sensor value and which one of the FSR won on the LCD screen.
 
-<img src="https://lh5.googleusercontent.com/e4SNCfPzJEfk9xZaA2iYIhqdx-op0qxzy5oPVCqOCV1iIiuiOMKN3SLguTr1lWErY8JSDhD5UGaIXrkU5KbE=w1588-h925" data-canonical-src="https://lh5.googleusercontent.com/e4SNCfPzJEfk9xZaA2iYIhqdx-op0qxzy5oPVCqOCV1iIiuiOMKN3SLguTr1lWErY8JSDhD5UGaIXrkU5KbE=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/FSRfight.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/FSRfight.png" width="500" />
 
 # Part D. Timer
-<img src="https://lh6.googleusercontent.com/AeAQIbdADunLtzfdV5WoDFQn1PiOD_lPac-35BXDgaLHlk3zzjm1ERmcIaNxjzZhFItfsLaIV8cNRnOmKN_X=w1588-h925" data-canonical-src="https://lh6.googleusercontent.com/AeAQIbdADunLtzfdV5WoDFQn1PiOD_lPac-35BXDgaLHlk3zzjm1ERmcIaNxjzZhFItfsLaIV8cNRnOmKN_X=w1588-h925" width="500" />
 
-**Video:** 
-[Timer Video](https://drive.google.com/open?id=1HQSsyt-_hyOZXNrUzPHLDSZnuR51n0m2)
+### **Video:** 
+### [Timer Video](https://drive.google.com/open?id=1HQSsyt-_hyOZXNrUzPHLDSZnuR51n0m2)
+
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer.jpg" width="500" />
+
+
 
 **Explanation:**
 
@@ -118,4 +121,4 @@ When press the FSR, it will automatically start a countdown of 10 seconds. Durin
 
 **Code:**
 
-<img src="https://lh3.googleusercontent.com/G5IfweLxIbVBoc0OSGNZxHWEpU85GdkykE9hLCHetSzMZe-AhDJmVH02PvWLoKsDuK474OTM_s0UMd_Vke8L=w1588-h925" data-canonical-src="https://lh3.googleusercontent.com/G5IfweLxIbVBoc0OSGNZxHWEpU85GdkykE9hLCHetSzMZe-AhDJmVH02PvWLoKsDuK474OTM_s0UMd_Vke8L=w1588-h925" width="500" />
+<img src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/interactiveDevicesDesign/master/Lab4/timer.png" width="500" />
